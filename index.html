@@ -383,49 +383,6 @@ display: flex;
 flex-direction: column;
 gap: 16px;
 }
-.situation-illustration {
-background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
-border: 2px solid #93c5fd;
-border-radius: 12px;
-padding: 20px;
-margin: 16px 0 24px 0;
-text-align: center;
-}
-.situation-illustration-emoji {
-font-size: 80px;
-margin-bottom: 12px;
-display: block;
-line-height: 1;
-}
-.situation-illustration-caption {
-font-size: 13px;
-color: var(--text-muted);
-font-style: italic;
-margin-top: 8px;
-}
-.situation-grid {
-display: grid;
-grid-template-columns: 1fr 1fr;
-gap: 16px;
-margin-bottom: 24px;
-}
-.situation-card {
-background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
-border: 2px solid #93c5fd;
-border-radius: 12px;
-padding: 16px;
-text-align: center;
-}
-.situation-card-emoji {
-font-size: 50px;
-margin-bottom: 8px;
-display: block;
-}
-.situation-card-text {
-font-size: 13px;
-color: var(--text);
-font-weight: 500;
-}
 .drag-container {
 display: grid;
 grid-template-columns: 1fr 1fr;
@@ -487,7 +444,7 @@ border: 2px dashed var(--border);
 border-radius: 10px;
 padding: 10px;
 margin-bottom: 8px;
-min-height: 48px;
+min-height: 56px;
 display: flex;
 flex-wrap: wrap;
 gap: 6px;
@@ -725,7 +682,6 @@ font-size: 13px;
 .info-blocks { grid-template-columns: 1fr; }
 .progress-widget { display: none !important; }
 .drag-container { grid-template-columns: 1fr; }
-.situation-grid { grid-template-columns: 1fr; }
 .situation-layout { grid-template-columns: 1fr; }
 }
 @media (max-width: 768px) {
@@ -921,7 +877,6 @@ font-size: 13px;
 <div class="feedback feedback-warning mb-24">
 <strong>📌 Інструкція:</strong> Визнач категорію стану для кожної ситуації.
 </div>
-
 <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
 <strong style="color: var(--primary); font-size: 16px; margin-bottom: 12px; display: block;">💔 Ситуація 1:</strong>
 <p style="margin-bottom: 16px;">Дівчина скаржиться на сильний біль у грудях, їй важко говорити, обличчя зблідло.</p>
@@ -940,7 +895,6 @@ font-size: 13px;
 </div>
 </div>
 </div>
-
 <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
 <strong style="color: var(--primary); font-size: 16px; margin-bottom: 12px; display: block;">🚴 Ситуація 2:</strong>
 <p style="margin-bottom: 16px;">Хлопець упав із велосипеда, скаржиться на гострий біль у нозі, деформація кінцівки.</p>
@@ -959,7 +913,6 @@ font-size: 13px;
 </div>
 </div>
 </div>
-
 <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
 <strong style="color: var(--primary); font-size: 16px; margin-bottom: 12px; display: block;">🐝 Ситуація 3:</strong>
 <p style="margin-bottom: 16px;">Жінку вкусила комаха, нога набрякла, місце укусу гаряче та свербить.</p>
@@ -978,7 +931,6 @@ font-size: 13px;
 </div>
 </div>
 </div>
-
 <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
 <strong style="color: var(--primary); font-size: 16px; margin-bottom: 12px; display: block;">🤒 Ситуація 4:</strong>
 <p style="margin-bottom: 16px;">Дівчинка прокинулася від болю в животі, висока температура.</p>
@@ -997,7 +949,6 @@ font-size: 13px;
 </div>
 </div>
 </div>
-
 <div id="s2Task1Feedback" class="feedback" style="display:none;"></div>
 <div class="navigation">
 <button class="btn btn-secondary" onclick="showS2('s2Theory')">← Назад</button>
@@ -1116,77 +1067,134 @@ font-size: 13px;
 <h4>🫀 Непрямий масаж серця</h4>
 <ol style="padding-left: 24px; margin: 12px 0;">
 <li style="margin-bottom: 8px;">Покладіть людину на тверду рівну поверхню</li>
-<li style="margin-bottom: 8px;">Складіть руки в замок долоня над долонею на середині грудини</li>
-<li style="margin-bottom: 8px;">Випряміть руки під прямим кутом</li>
-<li style="margin-bottom: 8px;">Робіть натискання на глибину <strong>5–6 см</strong> з частотою <strong>100–120 разів на хвилину</strong></li>
+<li style="margin-bottom: 8px;">Складіть руки в замок долоня над долонею та розташуйте на середині грудини</li>
+<li style="margin-bottom: 8px;">Випряміть руки під прямим кутом і перенесіть на них вагу свого тіла</li>
+<li style="margin-bottom: 8px;">Робіть натискання (компресії) на грудну клітину на глибину <strong>5–6 см</strong> з частотою <strong>100–120 разів на хвилину</strong></li>
 </ol>
 </div>
 <div class="theory-compact" style="background: linear-gradient(135deg, var(--theory-green) 0%, #bbf7d0 100%); border-color: #86efac;">
 <h4>🫁 Штучне дихання (якщо можливо)</h4>
 <ol style="padding-left: 24px; margin: 12px 0;">
 <li style="margin-bottom: 8px;">Накладіть маску-клапан</li>
-<li style="margin-bottom: 8px;">Відкиньте голову потерпілого і підійміть підборіддя</li>
-<li style="margin-bottom: 8px;">Затисніть ніс і зробіть два вдихи «рот до рота»</li>
-<li style="margin-bottom: 8px;">Чергуйте: <strong>30 компресій та 2 вдихи</strong></li>
+<li style="margin-bottom: 8px;">Відкиньте голову потерпілого і підійміть йому підборіддя</li>
+<li style="margin-bottom: 8px;">Затисніть ніс постраждалому і зробіть два вдихи «рот до рота». Перевіряйте, чи піднялася та опустилася грудна клітина після кожного вдиху</li>
+<li style="margin-bottom: 8px;">Чергуйте <strong>30 компресій та 2 вдихи</strong> (два вдихи мають тривати не довше 5 секунд)</li>
 </ol>
 </div>
 <div class="key-point">
-Компресії — головне в СЛР. Навіть без штучного дихання непрямий масаж серця може врятувати життя!
+Компресії — головне в СЛР. Не бійтеся діяти — це може врятувати життя!
 </div>
 <div class="navigation">
 <button class="btn btn-secondary" onclick="goToMainPage()">← До змісту</button>
 <button class="btn btn-primary" onclick="showS3('s3Task1')">Далі: Завдання 1 →</button>
 </div>
 </section>
+<!-- ⭐ STEP 3 TASK 1: ДВА БЛОКИ З ЧЕКБОКСАМИ -->
 <section class="card hidden" id="s3Task1">
 <h2>📝 Завдання 1. Алгоритм СЛР</h2>
 <div class="feedback feedback-warning mb-24">
-<strong>📌 Інструкція:</strong> Перетягни картки у правильній послідовності проведення СЛР.
+<strong>📌 Інструкція:</strong> Для кожної частини СЛР обери правильні кроки зі списку.
 </div>
-<div class="drag-container">
-<div class="drag-source">
-<h4>📦 Кроки СЛР:</h4>
-<div id="s3DragItems1">
-<div class="drag-item" draggable="true" data-step="3">
-<div class="drag-item-step">?</div>
-<div>30 компресій на глибину 5-6 см</div>
-</div>
-<div class="drag-item" draggable="true" data-step="1">
-<div class="drag-item-step">?</div>
-<div>Покласти на тверду поверхню</div>
-</div>
-<div class="drag-item" draggable="true" data-step="4">
-<div class="drag-item-step">?</div>
-<div>2 вдихи (якщо можливо)</div>
-</div>
-<div class="drag-item" draggable="true" data-step="2">
-<div class="drag-item-step">?</div>
-<div>Руки в замок на середину грудини</div>
+
+<!-- ЧАСТИНА 1: НЕПРЯМИЙ МАСАЖ СЕРЦЯ -->
+<div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+<strong style="color: var(--primary); font-size: 18px; margin-bottom: 16px; display: block;">🫀 Частина 1. Непрямий масаж серця</strong>
+<p style="margin-bottom: 16px; color: var(--text-muted);">Обери <strong>правильні кроки</strong> для виконання непрямого масажу серця:</p>
+<div class="task-options" id="s3Task1Part1">
+<div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
+<div class="option-checkbox"></div>
+<div class="option-text">
+<div class="option-label">🛏️ Покласти людину на тверду рівну поверхню</div>
 </div>
 </div>
-</div>
-<div class="drag-target">
-<h4>✅ Правильний порядок:</h4>
-<div id="s3DropZones1">
-<div class="drop-zone" data-position="1">
-<div class="drop-zone-number">1</div>
-<div class="drop-zone-text">Перетягни сюди</div>
-</div>
-<div class="drop-zone" data-position="2">
-<div class="drop-zone-number">2</div>
-<div class="drop-zone-text">Перетягни сюди</div>
-</div>
-<div class="drop-zone" data-position="3">
-<div class="drop-zone-number">3</div>
-<div class="drop-zone-text">Перетягни сюди</div>
-</div>
-<div class="drop-zone" data-position="4">
-<div class="drop-zone-number">4</div>
-<div class="drop-zone-text">Перетягни сюди</div>
+<div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
+<div class="option-checkbox"></div>
+<div class="option-text">
+<div class="option-label">🤲 Скласти руки в замок долоня над долонею та розташувати на середині грудини</div>
 </div>
 </div>
+<div class="option" data-correct="false" onclick="toggleOption(this)" tabindex="0">
+<div class="option-checkbox"></div>
+<div class="option-text">
+<div class="option-label">😷 Накласти маску-клапан</div>
+<div class="option-explanation">❌ Це крок штучного дихання, а не масажу серця!</div>
 </div>
 </div>
+<div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
+<div class="option-checkbox"></div>
+<div class="option-text">
+<div class="option-label">💪 Випрямити руки під прямим кутом і перенести на них вагу тіла</div>
+</div>
+</div>
+<div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
+<div class="option-checkbox"></div>
+<div class="option-text">
+<div class="option-label">📏 Робити натискання на грудну клітину на глибину 5–6 см з частотою 100–120 разів/хв</div>
+</div>
+</div>
+<div class="option" data-correct="false" onclick="toggleOption(this)" tabindex="0">
+<div class="option-checkbox"></div>
+<div class="option-text">
+<div class="option-label">🔄 Чергувати 30 компресій та 2 вдихи</div>
+<div class="option-explanation">❌ Це стосується штучного дихання!</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ЧАСТИНА 2: ШТУЧНЕ ДИХАННЯ -->
+<div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+<strong style="color: var(--primary); font-size: 18px; margin-bottom: 16px; display: block;">🫁 Частина 2. Штучне дихання</strong>
+<p style="margin-bottom: 16px; color: var(--text-muted);">Обери <strong>правильні кроки</strong> для виконання штучного дихання:</p>
+<div class="task-options" id="s3Task1Part2">
+<div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
+<div class="option-checkbox"></div>
+<div class="option-text">
+<div class="option-label">😷 Накласти маску-клапан</div>
+</div>
+</div>
+<div class="option" data-correct="false" onclick="toggleOption(this)" tabindex="0">
+<div class="option-checkbox"></div>
+<div class="option-text">
+<div class="option-label">🛏️ Покласти людину на тверду рівну поверхню</div>
+<div class="option-explanation">❌ Це крок непрямого масажу серця!</div>
+</div>
+</div>
+<div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
+<div class="option-checkbox"></div>
+<div class="option-text">
+<div class="option-label">🙃 Відкинути голову потерпілого і підняти йому підборіддя</div>
+</div>
+</div>
+<div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
+<div class="option-checkbox"></div>
+<div class="option-text">
+<div class="option-label">👃 Затиснути ніс постраждалому і зробити два вдихи «рот до рота»</div>
+</div>
+</div>
+<div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
+<div class="option-checkbox"></div>
+<div class="option-text">
+<div class="option-label">🔄 Чергувати 30 компресій та 2 вдихи (вдихи — не довше 5 секунд)</div>
+</div>
+</div>
+<div class="option" data-correct="false" onclick="toggleOption(this)" tabindex="0">
+<div class="option-checkbox"></div>
+<div class="option-text">
+<div class="option-label">🤲 Скласти руки в замок долоня над долонею</div>
+<div class="option-explanation">❌ Це стосується непрякого масажу серця!</div>
+</div>
+</div>
+<div class="option" data-correct="false" onclick="toggleOption(this)" tabindex="0">
+<div class="option-checkbox"></div>
+<div class="option-text">
+<div class="option-label">💪 Випрямити руки під прямим кутом</div>
+<div class="option-explanation">❌ Це крок непрякого масажу серця!</div>
+</div>
+</div>
+</div>
+</div>
+
 <div id="s3Task1Feedback" class="feedback" style="display:none;"></div>
 <div class="navigation">
 <button class="btn btn-secondary" onclick="showS3('s3Theory')">← Назад</button>
@@ -1294,14 +1302,14 @@ font-size: 13px;
 <div class="option" data-correct="true" onclick="selectOption(this, 's3Task4Options')" tabindex="0" role="radio">
 <div class="option-radio"></div>
 <div class="option-text">
-<div class="option-label">Так, це правильно — можна чергуватися, щоб не виснажитися</div>
+<div class="option-label">✅ Так, це правильно — можна чергуватися, щоб не виснажитися</div>
 <div class="option-explanation">✅ Правильно! Чергування дозволяє підтримувати якість СЛР.</div>
 </div>
 </div>
 <div class="option" data-correct="false" onclick="selectOption(this, 's3Task4Options')" tabindex="0" role="radio">
 <div class="option-radio"></div>
 <div class="option-text">
-<div class="option-label">Ні, тільки одна людина має робити СЛР</div>
+<div class="option-label">❌ Ні, тільки одна людина має робити СЛР</div>
 <div class="option-explanation">❌ Неправильно — можна і потрібно чергуватися!</div>
 </div>
 </div>
@@ -1358,13 +1366,15 @@ font-size: 13px;
 <h4>⚡ Судоми</h4>
 <p>Стан, коли людина раптово втрачає контроль над тілом (посмикування, падіння).</p>
 </div>
+<!-- ⭐ ОНОВЛЕНИЙ ТЕОРЕТИЧНИЙ БЛОК ПРО СУДОМИ -->
 <div class="theory-compact" style="background: linear-gradient(135deg, var(--theory-blue) 0%, #bfdbfe 100%); border-color: #93c5fd;">
-<h4>✅ Допомога при судомах:</h4>
+<h4>✅ Алгоритм допомоги при судомах:</h4>
 <ul>
-<li data-icon="🛡️">Захистіть голову (підкладіть подушку)</li>
-<li data-icon="✋">НЕ стримуйте судомні рухи</li>
-<li data-icon="🚫">НЕ відкривайте рот</li>
-<li data-icon="🫁">Після судом перевірте дихання</li>
+<li data-icon="🛡️"><strong>Захистіть голову постраждалого:</strong> підкладіть під неї подушку або складений одяг і притримуйте</li>
+<li data-icon="👀"><strong>Після закінчення судом</strong> перевірте, чи постраждалий дихає методом «Бачу — чую — відчуваю»</li>
+<li data-icon="🫀">Якщо людина <strong>не дихає</strong> — зробіть СЛР</li>
+<li data-icon="🛏️">Якщо <strong>дихає</strong> — покладіть її у стабільне положення</li>
+<li data-icon="🔍">Коли постраждалий <strong>прийде до свідомості</strong>, огляньте його на наявність травм</li>
 </ul>
 </div>
 <div class="key-point">
@@ -1452,7 +1462,7 @@ font-size: 13px;
 <div class="option" data-correct="false" onclick="toggleOption(this)" tabindex="0">
 <div class="option-checkbox"></div>
 <div class="option-text">
-<div class="option-label">📱 Підліток знімає відео</div>
+<div class="option-label">📱 Підліток знімає відео для контенту</div>
 <div class="option-explanation">❌ Це не заважає, хоча й не допомагає.</div>
 </div>
 </div>
@@ -1467,6 +1477,7 @@ font-size: 13px;
 <button class="btn btn-success" onclick="showS4('s4Task3')">Далі: Завдання 3 →</button>
 </div>
 </section>
+<!-- ⭐ STEP 4 TASK 3: ОНОВЛЕНИЙ АЛГОРИТМ ДОПОМОГИ ПРИ СУДОМАХ (5 КРОКІВ) -->
 <section class="card hidden" id="s4Task3">
 <h2>📝 Завдання 3. Алгоритм допомоги при судомах</h2>
 <div class="feedback feedback-warning mb-24">
@@ -1476,21 +1487,25 @@ font-size: 13px;
 <div class="drag-source">
 <h4>📦 Дії:</h4>
 <div id="s4DragItems3">
-<div class="drag-item" draggable="true" data-step="3">
+<div class="drag-item" draggable="true" data-step="4">
 <div class="drag-item-step">?</div>
-<div>Перевірити дихання після закінчення судом</div>
+<div>Якщо дихає — покласти у стабільне положення</div>
 </div>
 <div class="drag-item" draggable="true" data-step="1">
 <div class="drag-item-step">?</div>
-<div>Захистити голову (підкласти подушку)</div>
+<div>Захистити голову: підкласти подушку або складений одяг і притримувати</div>
 </div>
-<div class="drag-item" draggable="true" data-step="4">
+<div class="drag-item" draggable="true" data-step="3">
 <div class="drag-item-step">?</div>
-<div>Покласти у стабільне положення</div>
+<div>Якщо не дихає — зробити СЛР</div>
+</div>
+<div class="drag-item" draggable="true" data-step="5">
+<div class="drag-item-step">?</div>
+<div>Коли прийде до свідомості — оглянути на наявність травм</div>
 </div>
 <div class="drag-item" draggable="true" data-step="2">
 <div class="drag-item-step">?</div>
-<div>НЕ стримувати рухи</div>
+<div>Після закінчення судом перевірити дихання методом «Бачу — чую — відчуваю»</div>
 </div>
 </div>
 </div>
@@ -1511,6 +1526,10 @@ font-size: 13px;
 </div>
 <div class="drop-zone" data-position="4">
 <div class="drop-zone-number">4</div>
+<div class="drop-zone-text">Перетягни сюди</div>
+</div>
+<div class="drop-zone" data-position="5">
+<div class="drop-zone-number">5</div>
 <div class="drop-zone-text">Перетягни сюди</div>
 </div>
 </div>
@@ -2172,7 +2191,7 @@ renderStepNavigation();
 updateStep6Display();
 }
 function loadProgress() {
-const saved = localStorage.getItem('section9Progress_v2');
+const saved = sessionStorage.getItem('section9Progress_v2');
 if (saved) {
 try {
 const data = JSON.parse(saved);
@@ -2340,7 +2359,6 @@ document.getElementById('step3Page').classList.remove('hidden');
 document.getElementById('headerTitle').textContent = '❤️ § 9. Невідкладні та критичні стани';
 state.currentStep = 3;
 showS3('s3Theory');
-initS3DragAndDrop1();
 } else if (stepNumber === 4) {
 document.getElementById('step4Page').classList.remove('hidden');
 document.getElementById('headerTitle').textContent = '😵 § 9. Невідкладні та критичні стани';
@@ -2382,7 +2400,6 @@ if (el) el.classList.add('hidden');
 });
 const target = document.getElementById(id);
 if (target) target.classList.remove('hidden');
-if (id === 's3Task1') initS3DragAndDrop1();
 window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 function showS4(id) {
@@ -2425,6 +2442,7 @@ container.querySelectorAll('.tf-option').forEach(opt => opt.classList.remove('se
 element.classList.add('selected');
 tfSelections[groupId] = element;
 }
+// STEP 1
 function checkS1Task1() {
 const selected = document.querySelector('#s1Task1Options .option.selected');
 const feedback = document.getElementById('s1Task1Feedback');
@@ -2451,6 +2469,7 @@ feedback.className = 'feedback feedback-error';
 feedback.innerHTML = '<strong>❌ Неправильно.</strong> Подумай: що може нашкодити непритомній людині?';
 }
 }
+// STEP 2
 function checkS2Task1() {
 const situations = ['s2Task1Sit1', 's2Task1Sit2', 's2Task1Sit3', 's2Task1Sit4'];
 let allCorrect = true;
@@ -2612,80 +2631,82 @@ document.querySelectorAll('#s2Task3TF .tf-option').forEach(opt => opt.classList.
 document.getElementById('s2Task3Feedback').style.display = 'none';
 showToast('🔄 Спробуй ще раз');
 }
-function initS3DragAndDrop1() {
-initUniversalDragDrop('s3DragItems1', '#s3DropZones1 .drop-zone', dropS3Order1);
-}
-function dropS3Order1(e) {
-e.preventDefault();
-this.classList.remove('drag-over');
-if (draggedItem) {
-if (this.classList.contains('filled')) {
-const existingText = this.querySelector('.drop-zone-text').textContent;
-const existingStep = this.dataset.step;
-const newItem = document.createElement('div');
-newItem.className = 'drag-item';
-newItem.draggable = true;
-newItem.dataset.step = existingStep;
-newItem.innerHTML = `<div class="drag-item-step">?</div><div>${existingText}</div>`;
-newItem.addEventListener('dragstart', dragStart);
-newItem.addEventListener('dragend', dragEnd);
-newItem.addEventListener('touchstart', touchStart, { passive: false });
-newItem.addEventListener('touchmove', touchMove, { passive: false });
-newItem.addEventListener('touchend', touchEnd, { passive: false });
-document.getElementById('s3DragItems1').appendChild(newItem);
-}
-const itemText = draggedItem.querySelector('div:last-child').textContent;
-this.innerHTML = `<div class="drop-zone-number">${this.dataset.position}</div><div class="drop-zone-text">${itemText}</div>`;
-this.classList.add('filled');
-this.dataset.step = draggedItem.dataset.step;
-draggedItem.remove();
-draggedItem = null;
-}
-}
+// ⭐ STEP 3 TASK 1: ОНОВЛЕНА ФУНКЦІЯ ДЛЯ ДВОХ БЛОКІВ З ЧЕКБОКСАМИ
 function checkS3Task1() {
-const dropZones = document.querySelectorAll('#s3DropZones1 .drop-zone');
 const feedback = document.getElementById('s3Task1Feedback');
 feedback.style.display = 'block';
-let allFilled = true;
-let dragCorrect = true;
-dropZones.forEach(zone => {
-if (!zone.classList.contains('filled')) { allFilled = false; return; }
-const position = parseInt(zone.dataset.position);
-const step = parseInt(zone.dataset.step);
-if (position === step) { zone.classList.add('correct'); zone.classList.remove('incorrect'); }
-else { zone.classList.add('incorrect'); zone.classList.remove('correct'); dragCorrect = false; }
-});
-if (!allFilled) {
+
+// Перевірка частини 1 (Непрямий масаж серця)
+const options1 = document.querySelectorAll('#s3Task1Part1 .option');
+const selected1 = Array.from(options1).filter(o => o.classList.contains('selected'));
+let part1Correct = true;
+let part1Answered = selected1.length > 0;
+
+if (!part1Answered) {
 feedback.className = 'feedback feedback-warning';
-feedback.innerHTML = '💡 Заповни всі позиції (1-2-3-4)!';
+feedback.innerHTML = '💡 Обери хоча б один варіант для кожної частини!';
 return;
 }
-if (dragCorrect) {
+
+options1.forEach(opt => {
+const shouldBeSelected = opt.dataset.correct === 'true';
+const isSelected = opt.classList.contains('selected');
+if (shouldBeSelected && isSelected) opt.classList.add('correct');
+else if (!shouldBeSelected && isSelected) { opt.classList.add('incorrect'); part1Correct = false; }
+else if (shouldBeSelected && !isSelected) part1Correct = false;
+opt.classList.add('disabled');
+});
+
+// Перевірка частини 2 (Штучне дихання)
+const options2 = document.querySelectorAll('#s3Task1Part2 .option');
+const selected2 = Array.from(options2).filter(o => o.classList.contains('selected'));
+let part2Correct = true;
+let part2Answered = selected2.length > 0;
+
+if (!part2Answered) {
+feedback.className = 'feedback feedback-warning';
+feedback.innerHTML = '💡 Обери хоча б один варіант для кожної частини!';
+// Скидаємо стан першої частини для повторної спроби
+options1.forEach(opt => opt.classList.remove('correct', 'incorrect', 'disabled'));
+return;
+}
+
+options2.forEach(opt => {
+const shouldBeSelected = opt.dataset.correct === 'true';
+const isSelected = opt.classList.contains('selected');
+if (shouldBeSelected && isSelected) opt.classList.add('correct');
+else if (!shouldBeSelected && isSelected) { opt.classList.add('incorrect'); part2Correct = false; }
+else if (shouldBeSelected && !isSelected) part2Correct = false;
+opt.classList.add('disabled');
+});
+
+// Загальний результат
+if (part1Correct && part2Correct) {
 feedback.className = 'feedback feedback-success';
-feedback.innerHTML = '<strong>✅ Правильно!</strong> Алгоритм СЛР: 1.Покласти, 2.Руки на грудину, 3.30 компресій, 4.2 вдихи.';
+feedback.innerHTML = '<strong>✅ Чудово!</strong> Ти правильно визначив(ла) усі кроки для непрякого масажу серця та штучного дихання!';
 addCorrect('step3_task1');
 } else {
+let msg = '<strong>❌ Є помилки.</strong> ';
+if (!part1Correct) msg += 'Перевір кроки непрякого масажу серця. ';
+if (!part2Correct) msg += 'Перевір кроки штучного дихання. ';
+msg += 'Спробуй ще раз.';
 feedback.className = 'feedback feedback-error';
-feedback.innerHTML = '<strong>❌ Неправильно.</strong> Правильний порядок: 1.Покласти, 2.Руки на грудину, 3.30 компресій, 4.2 вдихи.';
+feedback.innerHTML = msg;
+// Скидаємо стан для повторної спроби
+options1.forEach(opt => opt.classList.remove('correct', 'incorrect', 'disabled'));
+options2.forEach(opt => opt.classList.remove('correct', 'incorrect', 'disabled'));
 }
 }
+
 function retryS3Task1() {
 if (progressTracker.answered.has('step3_task1')) { showToast('✅ Це завдання вже зараховано!'); return; }
-document.querySelectorAll('#s3DropZones1 .drop-zone').forEach(zone => {
-zone.classList.remove('filled', 'correct', 'incorrect');
-zone.innerHTML = `<div class="drop-zone-number">${zone.dataset.position}</div><div class="drop-zone-text">Перетягни сюди</div>`;
-delete zone.dataset.step;
+document.querySelectorAll('#s3Task1Part1 .option, #s3Task1Part2 .option').forEach(opt => {
+opt.classList.remove('selected', 'correct', 'incorrect', 'disabled');
 });
-document.getElementById('s3DragItems1').innerHTML = `
-<div class="drag-item" draggable="true" data-step="3"><div class="drag-item-step">?</div><div>30 компресій на глибину 5-6 см</div></div>
-<div class="drag-item" draggable="true" data-step="1"><div class="drag-item-step">?</div><div>Покласти на тверду поверхню</div></div>
-<div class="drag-item" draggable="true" data-step="4"><div class="drag-item-step">?</div><div>2 вдихи (якщо можливо)</div></div>
-<div class="drag-item" draggable="true" data-step="2"><div class="drag-item-step">?</div><div>Руки в замок на середину грудини</div></div>
-`;
-initS3DragAndDrop1();
 document.getElementById('s3Task1Feedback').style.display = 'none';
-showToast('🔄 Спробуй впорядкувати ще раз');
+showToast('🔄 Спробуй ще раз');
 }
+
 function checkS3Task2() {
 const options = document.querySelectorAll('#s3Task2Options .option');
 const feedback = document.getElementById('s3Task2Feedback');
@@ -2788,6 +2809,7 @@ document.querySelectorAll('#s3Task4Options .option').forEach(opt => opt.classLis
 document.getElementById('s3Task4Feedback').style.display = 'none';
 showToast('🔄 Спробуй ще раз');
 }
+// ⭐ STEP 4 TASK 3: ОНОВЛЕНА ФУНКЦІЯ ДЛЯ 5 КРОКІВ
 function initS4DragAndDrop3() {
 initUniversalDragDrop('s4DragItems3', '#s4DropZones3 .drop-zone', dropS4Order3);
 }
@@ -2817,6 +2839,51 @@ this.dataset.step = draggedItem.dataset.step;
 draggedItem.remove();
 draggedItem = null;
 }
+}
+function checkS4Task3() {
+const dropZones = document.querySelectorAll('#s4DropZones3 .drop-zone');
+const feedback = document.getElementById('s4Task3Feedback');
+feedback.style.display = 'block';
+let allFilled = true;
+let dragCorrect = true;
+dropZones.forEach(zone => {
+if (!zone.classList.contains('filled')) { allFilled = false; return; }
+const position = parseInt(zone.dataset.position);
+const step = parseInt(zone.dataset.step);
+if (position === step) { zone.classList.add('correct'); zone.classList.remove('incorrect'); }
+else { zone.classList.add('incorrect'); zone.classList.remove('correct'); dragCorrect = false; }
+});
+if (!allFilled) {
+feedback.className = 'feedback feedback-warning';
+feedback.innerHTML = '💡 Заповни всі 5 позицій!';
+return;
+}
+if (dragCorrect) {
+feedback.className = 'feedback feedback-success';
+feedback.innerHTML = '<strong>✅ Правильно!</strong> Алгоритм: 1.Захистити голову → 2.Перевірити дихання → 3.Якщо не дихає — СЛР → 4.Якщо дихає — стабільне положення → 5.Оглянути на травми.';
+addCorrect('step4_task3');
+} else {
+feedback.className = 'feedback feedback-error';
+feedback.innerHTML = '<strong>❌ Неправильно.</strong> Правильний порядок: 1.Захистити голову (підкласти подушку/одяг) → 2.Після судом перевірити дихання «Бачу — чую — відчуваю» → 3.Якщо не дихає — зробити СЛР → 4.Якщо дихає — покласти у стабільне положення → 5.Коли прийде до свідомості — оглянути на травми.';
+}
+}
+function retryS4Task3() {
+if (progressTracker.answered.has('step4_task3')) { showToast('✅ Це завдання вже зараховано!'); return; }
+document.querySelectorAll('#s4DropZones3 .drop-zone').forEach(zone => {
+zone.classList.remove('filled', 'correct', 'incorrect');
+zone.innerHTML = `<div class="drop-zone-number">${zone.dataset.position}</div><div class="drop-zone-text">Перетягни сюди</div>`;
+delete zone.dataset.step;
+});
+document.getElementById('s4DragItems3').innerHTML = `
+<div class="drag-item" draggable="true" data-step="4"><div class="drag-item-step">?</div><div>Якщо дихає — покласти у стабільне положення</div></div>
+<div class="drag-item" draggable="true" data-step="1"><div class="drag-item-step">?</div><div>Захистити голову: підкласти подушку або складений одяг і притримувати</div></div>
+<div class="drag-item" draggable="true" data-step="3"><div class="drag-item-step">?</div><div>Якщо не дихає — зробити СЛР</div></div>
+<div class="drag-item" draggable="true" data-step="5"><div class="drag-item-step">?</div><div>Коли прийде до свідомості — оглянути на наявність травм</div></div>
+<div class="drag-item" draggable="true" data-step="2"><div class="drag-item-step">?</div><div>Після закінчення судом перевірити дихання методом «Бачу — чую — відчуваю»</div></div>
+`;
+initS4DragAndDrop3();
+document.getElementById('s4Task3Feedback').style.display = 'none';
+showToast('🔄 Спробуй впорядкувати ще раз');
 }
 function checkS4Task1() {
 const options = document.querySelectorAll('#s4Task1Options .option');
@@ -2888,50 +2955,6 @@ document.querySelectorAll('#s4Task2Options .option').forEach(opt => opt.classLis
 document.getElementById('s4Task2Feedback').style.display = 'none';
 showToast('🔄 Спробуй ще раз');
 }
-function checkS4Task3() {
-const dropZones = document.querySelectorAll('#s4DropZones3 .drop-zone');
-const feedback = document.getElementById('s4Task3Feedback');
-feedback.style.display = 'block';
-let allFilled = true;
-let dragCorrect = true;
-dropZones.forEach(zone => {
-if (!zone.classList.contains('filled')) { allFilled = false; return; }
-const position = parseInt(zone.dataset.position);
-const step = parseInt(zone.dataset.step);
-if (position === step) { zone.classList.add('correct'); zone.classList.remove('incorrect'); }
-else { zone.classList.add('incorrect'); zone.classList.remove('correct'); dragCorrect = false; }
-});
-if (!allFilled) {
-feedback.className = 'feedback feedback-warning';
-feedback.innerHTML = '💡 Заповни всі позиції (1-2-3-4)!';
-return;
-}
-if (dragCorrect) {
-feedback.className = 'feedback feedback-success';
-feedback.innerHTML = '<strong>✅ Правильно!</strong> Алгоритм: 1.Захистити голову, 2.Не стримувати, 3.Перевірити дихання, 4.Стабільне положення.';
-addCorrect('step4_task3');
-} else {
-feedback.className = 'feedback feedback-error';
-feedback.innerHTML = '<strong>❌ Неправильно.</strong> Правильний порядок: 1.Захистити голову, 2.НЕ стримувати рухи, 3.Перевірити дихання, 4.Стабільне положення.';
-}
-}
-function retryS4Task3() {
-if (progressTracker.answered.has('step4_task3')) { showToast('✅ Це завдання вже зараховано!'); return; }
-document.querySelectorAll('#s4DropZones3 .drop-zone').forEach(zone => {
-zone.classList.remove('filled', 'correct', 'incorrect');
-zone.innerHTML = `<div class="drop-zone-number">${zone.dataset.position}</div><div class="drop-zone-text">Перетягни сюди</div>`;
-delete zone.dataset.step;
-});
-document.getElementById('s4DragItems3').innerHTML = `
-<div class="drag-item" draggable="true" data-step="3"><div class="drag-item-step">?</div><div>Перевірити дихання після закінчення судом</div></div>
-<div class="drag-item" draggable="true" data-step="1"><div class="drag-item-step">?</div><div>Захистити голову (підкласти подушку)</div></div>
-<div class="drag-item" draggable="true" data-step="4"><div class="drag-item-step">?</div><div>Покласти у стабільне положення</div></div>
-<div class="drag-item" draggable="true" data-step="2"><div class="drag-item-step">?</div><div>НЕ стримувати рухи</div></div>
-`;
-initS4DragAndDrop3();
-document.getElementById('s4Task3Feedback').style.display = 'none';
-showToast('🔄 Спробуй впорядкувати ще раз');
-}
 function checkS4Task4() {
 const options = document.querySelectorAll('#s4Task4Options .option');
 const feedback = document.getElementById('s4Task4Feedback');
@@ -2968,6 +2991,7 @@ document.querySelectorAll('#s4Task4Options .option').forEach(opt => opt.classLis
 document.getElementById('s4Task4Feedback').style.display = 'none';
 showToast('🔄 Спробуй ще раз');
 }
+// STEP 5
 function initS5DragAndDrop1() {
 initUniversalDragDrop('s5DragItems1', '#s5DropZones1 .drop-zone', dropS5Order1);
 }
@@ -3154,6 +3178,7 @@ document.querySelectorAll('#s5Task4Options .option').forEach(opt => opt.classLis
 document.getElementById('s5Task4Feedback').style.display = 'none';
 showToast('🔄 Спробуй ще раз');
 }
+// РІЗНЕ
 function rate(skillIndex, rating) {
 state.selfRatings[skillIndex - 1] = rating;
 saveProgress();
@@ -3172,7 +3197,7 @@ setTimeout(() => { activeStar.style.transform = ''; }, 200);
 }
 function resetProgress() {
 if (confirm('Ти впевнений(а), що хочеш почати спочатку? Весь прогрес буде скинуто.')) {
-localStorage.removeItem('section9Progress_v2');
+sessionStorage.removeItem('section9Progress_v2');
 progressTracker.correct = 0;
 progressTracker.total = 0;
 progressTracker.answered = new Set();
